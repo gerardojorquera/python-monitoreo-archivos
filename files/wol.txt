@@ -1,0 +1,19 @@
+WolCmd.exe <mac> <ip> <mascara>
+
+wolcmd.exe [mac address] [ip address] [subnet mask] [port number]
+ 
+Wolcmd.exe AABBCCDDEEFF 192.168.1.100 255.255.255.0
+
+The default port number is 7
+
+Wolcmd.exe 386077BE8154 10.10.10.44 255.255.255.0
+
+
+case "CMD_WOL":
+                                computer = (ComputerInfo)item.Tag;
+                                if (!computer.MacAddress.Equals("") && !computer.Ip.Equals(""))
+                                    fs.shell("cmd", "/k \\\\SOFTLAND.CHILEPOST.CL\\Sistemas\\Soporte\\WolCmd.exe " + computer.MacAddress + " " + computer.Ip + " 255.255.255.0");
+                                break;
+
+
+wolcmd.exe 7071BC99F528 10.10.10.66 255.255.255.0
