@@ -1,0 +1,5 @@
+# Importar Watchdog (Monitoreo de archivos):
+pip install watchdog
+
+# Como formatear una fecha:
+datetime.now().strftime("%Y-%m-%d %H:%M:%S") for formatted time
